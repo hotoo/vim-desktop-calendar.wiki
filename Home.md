@@ -26,4 +26,4 @@ http://www.gcatholic.org/calendar/2024/General-D-zt.htm
 - 日期#：各语种都是标绿
 - 日期#nl: 荷兰语标绿，其他标红
 
-这个日历延续 Bram Moolenaar 的传统，继续对这些日期标红。
+这个日历延续 Bram Moolenaar 的传统，继续对这些日期标红或标绿。
