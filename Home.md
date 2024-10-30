@@ -35,8 +35,8 @@ http://www.gcatholic.org/calendar/2024/General-D-zt.htm
 ## 导出PDF
 
 1. 选中需要导出的数据表（标签页）
-2. <Cmd-p> print 进入打印模式
-3. 点击“打印...”按钮
+2. &lt;Cmd-p&gt; 或菜单 “文件-打印” 进入打印模式
+3. 点击“打印...”按钮；截取 screenshot 并保存
 4. 开启彩色，导出 PDF
 
 不要直接使用 Numbers.app “文件”菜单中的导出，这个会导出所有数据表到一个 PDF 中。
