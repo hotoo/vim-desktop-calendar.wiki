@@ -29,3 +29,14 @@ http://www.gcatholic.org/calendar/2024/General-D-zt.htm
 - 日期#nl: 荷兰语标绿，其他标红
 
 这个日历延续 Bram Moolenaar 的传统，继续对这些日期标红或标绿。
+
+另外 8月3日是 Bram Moolenaar 的忌日，会在日历中标为绿色。
+
+## 导出PDF
+
+1. 选中需要导出的数据表（标签页）
+2. <Cmd-p> print 进入打印模式
+3. 点击“打印...”按钮
+4. 开启彩色，导出 PDF
+
+不要直接使用 Numbers.app “文件”菜单中的导出，这个会导出所有数据表到一个 PDF 中。
